@@ -1,4 +1,4 @@
-## Response-Dynamics
+# Response-Dynamics
 
 Data and analysis code for:
 
@@ -58,8 +58,8 @@ SI    | Appendix figures; MIC analysis of the panel; responses to other drugs.
    tree `PA_tree_pruned.tree`, drops the contrasts that are zero by construction (those computed 
    within clades invariant for the binary trait), and writes `pics_binary.csv` (21 retained contrasts) 
    and `pics_cont.csv` (all 48 contrasts).
-4. `Fig5DE.m` — regresses the contrasts through the origin and produces Fig 5D, Fig 5E
-   and the panels of Appendix Figure S18.
+4. `Fig5DE.m` — regresses the contrasts through the origin and produces 'Fig 5D', 'Fig 5E'
+   and the panels of Appendix 'Figure S18'.
 
 ## Citation
 
