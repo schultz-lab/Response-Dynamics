@@ -8,16 +8,16 @@ D. Schultz. *Molecular Systems Biology* (2026).
 
 ## Datasets
 
-| File | Excel | Figures | Contents |
-|---|---|---|---|
-| `microfluidics.mat` | `excel/microfluidics.xlsx` | Fig 1, Fig 2; Appendix Fig S1, S3, S5, S6 | Mother-machine single-cell traces for WT, ΔmexZ and ΔmexY: cell length, accumulated growth, division events, growth rate, mexXY reporter, constitutive reporter, normalised mexXY. 3 genotypes × 36 mother cells × 213 frames at 5 min. 1000 µg/ml spectinomycin at t = 0. |
-| `microfluidics_cell_fates.mat` | (included in the workbook above) | Fig 1E–K | The arrested / moribund / recovered classification of the 36 WT cells, assigned from the number of divisions after the first 90 min. Indexed like the second dimension of the WT slice of `microfluidics.mat`. |
-| `continuous_cultures.xlsx` | — | Fig 3; Appendix Fig S7 | Chemostat monocultures and WT vs ΔmexZ competitions at 700 and 1000 µg/ml: OD, mKO fluorescence and time, with a CFU sheet per run. Already an Excel file, so it is not duplicated. |
-| `response_dynamics.mat` | `excel/response_dynamics.xlsx` | Fig 4A–F; Appendix Fig S8AB, S9 | Response Dynamics assay on the three lab strains: 3 independent cultures × 10 spectinomycin concentrations × 503 timepoints. |
-| `other_drugs.mat` | `excel/other_drugs.xlsx` | Fig 4G–J | Population responses to ampicillin, carbenicillin, ciprofloxacin and gentamicin. For each drug the two curves that appear in the published panel: the no-drug control and the one exposed concentration (ampicillin 3500, carbenicillin 1000, ciprofloxacin 0.15, gentamicin 6.0 µg/ml). |
-| `response_dynamics_ipcd.mat` | `excel/response_dynamics_ipcd.xlsx` | Fig 5C–E, Table 1; Appendix Fig S12–S17 | Response Dynamics assay across the 49-strain IPCD panel: 49 strains × 8 concentrations × 348 timepoints. |
-| `mic_ipcd.mat` | `excel/mic_ipcd.xlsx` | Table 1; Appendix Fig S19–S25 | IC₅₀ and MIC runs for the 49-strain panel, drug present from inoculation. The concentration gradient is recorded per strain. |
-| `mic_labstrains.mat` | `excel/mic_labstrains.xlsx` | Appendix Fig S10 | IC₅₀ and MIC runs for PA14, ΔmexZ and ΔmexY (8 runs × 12 concentrations × 240 timepoints). |
+| File | Figures | Contents |
+|---|---|---|
+| `microfluidics.mat` | Fig 1, Fig 2; Appendix Fig S1, S3, S5, S6 | Mother-machine single-cell traces for WT, ΔmexZ and ΔmexY: cell length, accumulated growth, division events, growth rate, mexXY reporter, constitutive reporter, normalised mexXY. 3 genotypes × 36 mother cells × 213 frames at 5 min. 1000 µg/ml spectinomycin at t = 0. |
+| `microfluidics_cell_fates.mat` | Fig 1E–K | The arrested / moribund / recovered classification of the 36 WT cells, assigned from the number of divisions after the first 90 min. Indexed like the second dimension of the WT slice of `microfluidics.mat`. |
+| `continuous_cultures.xlsx` | Fig 3; Appendix Fig S7 | Chemostat monocultures and WT vs ΔmexZ competitions at 700 and 1000 µg/ml: OD, mKO fluorescence and time, with a CFU sheet per run. Already an Excel file, so it is not duplicated. |
+| `response_dynamics.mat` | Fig 4A–F; Appendix Fig S8AB, S9 | Response Dynamics assay on the three lab strains: 3 independent cultures × 10 spectinomycin concentrations × 503 timepoints. |
+| `other_drugs.mat` | Fig 4G–J | Population responses to ampicillin, carbenicillin, ciprofloxacin and gentamicin. For each drug the two curves that appear in the published panel: the no-drug control and the one exposed concentration (ampicillin 3500, carbenicillin 1000, ciprofloxacin 0.15, gentamicin 6.0 µg/ml). |
+| `response_dynamics_ipcd.mat` | Fig 5C–E, Table 1; Appendix Fig S12–S17 | Response Dynamics assay across the 49-strain IPCD panel: 49 strains × 8 concentrations × 348 timepoints. |
+| `mic_ipcd.mat` | Table 1; Appendix Fig S19–S25 | IC₅₀ and MIC runs for the 49-strain panel, drug present from inoculation. The concentration gradient is recorded per strain. |
+| `mic_labstrains.mat` | Appendix Fig S10 | IC₅₀ and MIC runs for PA14, ΔmexZ and ΔmexY (8 runs × 12 concentrations × 240 timepoints). |
 
 ### `sequences/` — the IPCD panel
 
